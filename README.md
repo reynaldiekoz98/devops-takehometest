@@ -1,4 +1,6 @@
-# quote-api on a local spot/on-demand Kubernetes cluster
+# Kubernetes with ArgoCD and Helm on a Local Spot, On-Demand and GPU Cluster (k3d)
+
+**Keywords:** kubernetes, helm, argocd, k3d, gitops, spot instances, github actions, trivy, semgrep
 
 A small Python HTTP service, deployed by ArgoCD from its own Helm chart onto a local k3d cluster that simulates spot,
 on-demand and GPU nodepools. Everything runs in Docker; the only thing the host needs is Docker.
